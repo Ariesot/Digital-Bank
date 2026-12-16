@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: aliceblue;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    text-decoration: none;
+    margin: 15px;
+    color: gray;
+}
+
+nav ul li a:hover{
+    text-decoration: 2px underline rgb(16, 218, 16);
+}
+
+.btn{
+    background-color: rgb(16, 218, 16);
+    padding: 8px 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn a{
+    text-decoration: none;
+    color: white;
+}
+
+header{
+    display: flex;
+    margin: 100px;
+}
+
+header div h1{
+    width: 250px ;
+    font-weight: lighter;
+    margin-bottom: 20px;
+}
+
+.hero-section img{
+    width: 40%;
+    height: 10%;
+}
+
+header div p{
+    width: 55%;
+    color: gray;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.about-digitalbank{
+    background-color: rgb(245, 245, 245);
+    padding: 100px 100px 0px 100px;
+}
+
+.about-digitalbank main h1{
+    font-weight: lighter;
+    margin-bottom: 20px;
+}
+
+.about-digitalbank main p{
+    color: gray;
+    width: 50%;
+    line-height: 1.3;
+}
+
+.about-digitalbank .digital-bank{
+    display: flex;
+    gap: 20px;
+    padding-top: 30px;
+}
+
+.about-digitalbank .digital-bank div img{
+    width: 50px;
+    height: 50px;
+}
+
+.about-digitalbank .digital-bank div h3{
+    margin: 20px 0;
+    font-weight: lighter;
+}
+
+.about-digitalbank .digital-bank div p{
+    color: gray;
+    line-height: 1.3;
+}
+
+.latest-articles{
+    background-color: whitesmoke;
+    padding: 80px;
+}
+
+.latest-articles h1{
+    font-weight: lighter;
+    padding: 30px;
+}
+
+.latest-articles main {
+    display: flex;
+}
+
+.latest-articles main div{
+    margin: 20px;
+    background-color: white;
+    width: 60%;
+}
+
+.latest-articles main div img{
+    width: 100%;
+    height: 50%;
+}
+
+.latest-articles main div aside{
+    padding: 15px;
+}
+
+.latest-articles main div aside h6{
+    color: rgb(156, 155, 155);
+}
+
+.latest-articles main div aside h3{
+    font-weight: lighter;
+    margin: 12px 0 8px 0;
+}
+
+.latest-articles main div aside p{
+    color: gray;
+    width: 220px;
+}
+
+
+footer{
+    display: flex;
+    background-color: rgb(41, 39, 41);
+    justify-content: space-evenly;
+    padding: 30px ;
+}
+
+footer .footer-pictures .footer-media{
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+footer .footer-pictures .footer-media img{
+    width: 17%;
+    height: 17%;
+    padding: 3px;
+}
+
+footer .first-part li a{
+    text-decoration: none;
+    color: white;
+}
+
+footer .first-part li a:hover{
+    color: rgb(16, 218, 16);
+}
+
+
+footer .first-part li{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    list-style: none;
+}
+
+footer .final p{
+    color: gray;
+    margin: 30px 0;
+}
+
+
+@media only screen and (max-width:850px){
+    nav ul li{
+        display: none;
+    }
+
+    header{
+        margin: 0;
+        flex-direction:column-reverse;
+        margin-left: 40px;
+        margin-right: 60px;
+        margin-top: 30px;
+    }
+
+    .hero-section img{
+        width: 290px;
+        height: 290px;
+        /* object-fit: cover; */
+    }
+
+    .hero-section .hero-text{
+        text-align: center;
+    }
+
+    .hero-section .hero-text p{
+        width: 100%;
+    }
+
+    .about-digitalbank{
+        padding: 70px;
+    }
+
+    .about-digitalbank main h1{
+        text-align: center;
+    }
+
+    .about-digitalbank main p{
+        width: 100%;
+    }
+
+    .about-digitalbank .digital-bank {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .latest-articles{
+        padding: 15px;
+        align-items: center;
+    }
+
+    .latest-articles h1{
+        text-align: center;
+        width: 300px;
+    }
+
+    .latest-articles main{
+        flex-direction: column;
+    }   
+
+    .latest-articles main div{
+        width: 330px
+    }
+
+    .latest-articles main div aside{
+        width: 280px;
+    }
+
+    footer{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+}
+
+
+
+
